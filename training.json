@@ -1,0 +1,18 @@
+{
+  "username": "",
+  "title": "Верх тела — силовая 2",
+  "trainingTypeId": 10,
+  "trainingTypeName": "力量训练",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {"type":"CIRCLE","circleTimes":4,"description":"Подтягивания 4×5","children":[{"name":"Wide-Grip Pull-Up","reps":5,"rest":180}]},
+      {"type":"CIRCLE","circleTimes":4,"description":"Жим лёжа 54 кг — 4×8","children":[{"name":"Flat Bench Press","reps":8,"weight":54,"rest":180}]},
+      {"type":"CIRCLE","circleTimes":3,"description":"Тяга верхнего блока широким хватом 3×12","children":[{"name":"Seated Cable Underhand Row","reps":12,"rest":120}]},
+      {"type":"CIRCLE","circleTimes":3,"description":"Отжимания 3×15","children":[{"name":"Basic Push-Up","reps":15,"rest":90}]},
+      {"type":"CIRCLE","circleTimes":3,"description":"Пресс 3×15","children":[{"name":"90-Degree Crunch","reps":15,"rest":90}]},
+      {"type":"CIRCLE","circleTimes":3,"description":"Планка 3×45 секунд","children":[{"name":"Dynamic Plank","duration":45,"rest":60}]}
+    ]
+  },
+  "status": "AVAILABLE"
+}
