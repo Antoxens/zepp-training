@@ -1,0 +1,212 @@
+{
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/training.png",
+  "title": "Ноги — силовая 1",
+  "description": "Четверг, 24.12.2026. Неделя 1: присед 20 кг 3×8; становая 30 кг 3×5; жим ногами 3×10–12; сгибание ног 2×12–15; гиперэкстензия 2×10–12.",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "0",
+          "intervalUnit": "1",
+          "intervalUnitValue": "300",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "intervalDesc": "Разминка 5 минут",
+          "intervalTypeI18nKey": "gapType_warmup",
+          "lengthUnitI18nKey": "gap_metric",
+          "strengthWeight": "0-5"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "8",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Присед со штангой 20 кг — 3×8",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric",
+              "strengthWeight": "200-1"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "150",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "отдых",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "5",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Становая тяга классическая 30 кг — 3×5",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric",
+              "strengthWeight": "300-1"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "180",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "отдых",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 3,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "10",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Жим ногами — подобрать вес, 3×10–12; оставить 2–3 повтора в запасе",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric",
+              "strengthWeight": "0-1"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "90",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "отдых",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "12",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Сгибание ног в тренажёре — подобрать вес, 2×12–15",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric",
+              "strengthWeight": "0-1"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "75",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "отдых",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          }
+        ]
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 2,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "10",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Гиперэкстензия с весом тела — 2×10–12",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric",
+              "strengthWeight": "0-5"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "отдых",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "status": "AVAILABLE",
+  "trainingTypeId": 10,
+  "trainingTypeName": "力量训练"
+}
