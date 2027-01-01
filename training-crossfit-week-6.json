@@ -1,0 +1,176 @@
+{
+  "username": "",
+  "avatar": "",
+  "shareUrl": "https://img-cdn.zepp.com/20230911/training.png",
+  "title": "CrossFit 10×10 — неделя 6",
+  "description": "Пятница 2027-02-05. 7 кругов: отжимания 10, альпинист 10, воздушные приседания 10, подъёмы корпуса 10. Между упражнениями 15 секунд, между кругами 60 секунд. Работать без отказа.",
+  "trainingIntervals": {
+    "type": "PARENT",
+    "children": [
+      {
+        "type": "NODE",
+        "trainingInterval": {
+          "intervalType": "0",
+          "intervalUnit": "1",
+          "intervalUnitValue": "300",
+          "alertRule": "0",
+          "alertRuleDetail": "0-0",
+          "lengthUnit": 0,
+          "strengthWeight": "0-5",
+          "intervalTypeI18nKey": "gapType_warmup",
+          "lengthUnitI18nKey": "gap_metric"
+        }
+      },
+      {
+        "type": "CIRCLE",
+        "circleTimes": 7,
+        "children": [
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "10",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Отжимания — 10 повторений",
+              "strengthWeight": "0-5",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric",
+              "actionType": 1057,
+              "actionName": "Basic Push-Up",
+              "selfWeightType": 1,
+              "mainPositions": [
+                22,
+                23
+              ],
+              "subPositions": [
+                5,
+                6
+              ]
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "15",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Переход — 15 сек",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "10",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Альпинист — 10 повторений",
+              "strengthWeight": "0-5",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "15",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Переход — 15 сек",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "10",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Воздушные приседания — 10 повторений",
+              "strengthWeight": "0-5",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "15",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Переход — 15 сек",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "1",
+              "intervalUnit": "10",
+              "intervalUnitValue": "10",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Подъёмы корпуса на пресс — 10 повторений",
+              "strengthWeight": "0-5",
+              "intervalTypeI18nKey": "gapType_training",
+              "intervalUnitI18nKey": "gap_pickUnit1",
+              "lengthUnitI18nKey": "gap_metric",
+              "actionType": 1028,
+              "actionName": "90-Degree Crunch",
+              "selfWeightType": 0,
+              "mainPositions": [
+                1,
+                2
+              ],
+              "subPositions": []
+            }
+          },
+          {
+            "type": "NODE",
+            "trainingInterval": {
+              "intervalType": "2",
+              "intervalUnit": "1",
+              "intervalUnitValue": "60",
+              "alertRule": "0",
+              "alertRuleDetail": "0-0",
+              "lengthUnit": 0,
+              "intervalDesc": "Отдых между кругами — 60 сек",
+              "intervalTypeI18nKey": "gapType_rest",
+              "lengthUnitI18nKey": "gap_metric"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "modalities": [],
+  "appName": "com.xiaomi.hm.health",
+  "status": "AVAILABLE",
+  "trainingTypeId": 10,
+  "trainingTypeName": "力量训练"
+}
